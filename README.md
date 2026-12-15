@@ -49,7 +49,7 @@ The system provides two user roles: **Customer** and **Advisor**, each with a de
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/AidaHaghdadi/Property-Management-System.git
+   git clone YOUR_REPOSITORY_URL
    ```
 
 2. Navigate to the project directory.
@@ -57,15 +57,15 @@ The system provides two user roles: **Customer** and **Advisor**, each with a de
 3. Compile the source file using a C++ compiler:
 
    ```bash
-   g++ Project.cpp -o Property_Management_System
+   g++ Project.cpp -o PropertyManagement
    ```
 
 4. Run the application:
 
    ```bash
-   ./Property_Management_System
+   ./PropertyManagement
    ```
-   
+
 ## Purpose
 
 This project was developed to practice C++ programming and strengthen my understanding of Object-Oriented Programming, particularly classes, inheritance, and class relationships.
